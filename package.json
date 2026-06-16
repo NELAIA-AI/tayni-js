@@ -1,0 +1,44 @@
+{
+  "name": "tayni",
+  "version": "0.1.0",
+  "description": "JavaScript/TypeScript bindings for TAYNI - Typed AI Native Instructions compiler",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "tayni",
+    "compiler",
+    "ai",
+    "code-generation",
+    "native",
+    "tiny-binaries",
+    "langchain"
+  ],
+  "author": "NELAIA-AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NELAIA-AI/tayni-js.git"
+  },
+  "homepage": "https://github.com/NELAIA-AI/tayni",
+  "bugs": {
+    "url": "https://github.com/NELAIA-AI/tayni/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
